@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "senses/senses.h"
 #ifdef SENSES_HAVE_REGALLOC
 #include "ir/analysis.h"

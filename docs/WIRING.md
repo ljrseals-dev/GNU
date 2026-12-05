@@ -6,9 +6,9 @@ You need two headers from mymodular: `ir/module.h` and `ir/util.h`. The function
 
 ## Mode 1: Vendoring
 1. Copy the `senses/` directory into your mymodular tree.
-2. Add `senses/senses.c senses/sight.c senses/hearing.c senses/touch.c senses/smell.c` to `SRCS` in mymodular's Makefile.
+2. Add `senses/senses.c senses/sight.c senses/hearing.c senses/touch.c senses/smell.c senses/taste.c` to `SRCS` in mymodular's Makefile.
 3. In `main.c`, include `senses/senses.h`, fill a `senses_opts_t`, and call `senses_attach(m, &opts)` after the pass pipeline and before emitting code.
-4. Taste is a script (`tests/taste/run.sh`), not a C file; it needs no linking.
+4. `senses/taste.c` is required because `senses_attach` calls it; at run time it shells out to `tests/taste/run.sh`, so copy `tests/taste/` too.
 
 ## Mode 2: Link-time
 Build mymodular's IR files as a static library, then:

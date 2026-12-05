@@ -16,7 +16,7 @@ typedef struct {
  * Returns 0 on success, nonzero if any enabled sense reported a failure. */
 int senses_attach(ir_module_t *m, const senses_opts_t *opts);
 
-/* Present for symmetry; senses hold no state, so this does nothing. */
+/* No-op. Senses hold no state and never own the IR; the caller (mymodular) frees it. */
 void senses_detach(void);
 
 int sense_sight_run(ir_module_t *m, FILE *out);

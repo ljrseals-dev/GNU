@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "senses/senses.h"
 
 /* Static per-function counts as TSV. No timing, nothing stored. */

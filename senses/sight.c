@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "senses/senses.h"
 
 /* Emits one Graphviz DOT graph per function. Read-only. */

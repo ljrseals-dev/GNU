@@ -1,4 +1,5 @@
 #include <stdlib.h>
+#include <stdio.h>
 #include "senses/senses.h"
 
 /* Taste compares executors, which needs source files and a toolchain, so it

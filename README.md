@@ -1,5 +1,7 @@
 # 5-Senses
 
+> Not GNU software. If you found this under a repository named `GNU`, the canonical name is `ljrseals-dev/5-Senses`.
+
 A diagnostic overlay for the `mymodular` compiler family that lets you inspect a compilation through five independent channels.
 
 ## What It Is
@@ -42,6 +44,7 @@ digraph main {
 ```
 
 ### Hearing
+Despite the name, this is a static summary, not live pass telemetry or timings.
 Prints per-function counts of blocks, vregs, instructions and calls as tab-separated values. It is a static summary, not a timing profile. Nothing is stored; output goes only to the stream you choose.
 Flag: `--hearing`
 ```sh

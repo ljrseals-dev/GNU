@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "senses/senses.h"
 
 /* Runs the IR verifier. Sanitizer checks are aspirational. */
