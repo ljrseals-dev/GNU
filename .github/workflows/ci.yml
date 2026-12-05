@@ -1,0 +1,24 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get mymodular headers and IR core
+        run: echo "Place mymodular at ./mymodular (see docs/WIRING.md)"
+      - name: make
+        run: make 2>&1 | tee build.log
+      - name: make test
+        run: make test 2>&1 | tee test.log
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs-${{ matrix.os }}
+          path: |
+            build.log
+            test.log

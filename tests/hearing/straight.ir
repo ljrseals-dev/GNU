@@ -1,0 +1,7 @@
+func main(0 params) {
+  B0:
+    %0 = const 1
+    br B1
+  B1:
+    ret %0
+}
